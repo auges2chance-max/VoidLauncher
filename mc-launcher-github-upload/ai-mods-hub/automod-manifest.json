@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-17T16:05:00Z",
+  "remote_manifest_url": null,
+  "modrinth_mods": [
+    {
+      "slug": "fabric-api",
+      "name": "Fabric API",
+      "auto_install_on_new_version": true,
+      "auto_update": true,
+      "loaders": ["fabric"],
+      "pinned_version": null,
+      "notes": "Essencial para mods Fabric"
+    },
+    {
+      "slug": "sodium",
+      "name": "Sodium",
+      "auto_install_on_new_version": true,
+      "auto_update": true,
+      "loaders": ["fabric", "quilt"],
+      "pinned_version": null,
+      "notes": "Otimização de renderização"
+    },
+    {
+      "slug": "lithium",
+      "name": "Lithium",
+      "auto_install_on_new_version": true,
+      "auto_update": true,
+      "loaders": ["fabric", "quilt"],
+      "pinned_version": null,
+      "notes": "Otimização de física e ticks"
+    },
+    {
+      "slug": "iris",
+      "name": "Iris Shaders",
+      "auto_install_on_new_version": true,
+      "auto_update": true,
+      "loaders": ["fabric", "quilt"],
+      "pinned_version": null,
+      "notes": "Suporte a shaders compatível com Sodium"
+    },
+    {
+      "slug": "modmenu",
+      "name": "Mod Menu",
+      "auto_install_on_new_version": true,
+      "auto_update": true,
+      "loaders": ["fabric"],
+      "pinned_version": null,
+      "notes": "Tela de gerenciamento de mods in-game"
+    },
+    {
+      "slug": "ferrite-core",
+      "name": "FerriteCore",
+      "auto_install_on_new_version": true,
+      "auto_update": true,
+      "loaders": ["fabric", "quilt"],
+      "pinned_version": null,
+      "notes": "Redução de uso de RAM"
+    },
+    {
+      "slug": "essential",
+      "name": "Essential",
+      "auto_install_on_new_version": false,
+      "auto_update": false,
+      "loaders": [],
+      "pinned_version": null,
+      "notes": "Desativado para não baixar nem atualizar automaticamente em versões novas"
+    }
+  ],
+  "custom_mods": []
+}
